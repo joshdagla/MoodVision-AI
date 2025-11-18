@@ -4,16 +4,16 @@ import Git from "../assets/github-icon-2.svg";
 export const Sections = () => {
   return (
     <div className="flex font-stretch-50% items-center space-x-8 -mx-4 font-serif font-thin text-2xl  text-orange-100">
-      <button className="hover:bg-orange-100 rounded-lg hover:text-orange-950">About MoodVision-AI</button>
-      <button className="hover:bg-orange-100 rounded-lg hover:text-orange-950">Real-Time Assessment</button>
-      <button className="hover:bg-orange-100 rounded-lg hover:text-orange-950">About Us</button>
+      <button className="hover:bg-orange-100 rounded-lg hover:text-orange-950 transition-all duration-300 ease-in-out hover:-translate-y-1 hover:shadow-lg">About MoodVision-AI</button>
+      <button className="hover:bg-orange-100 rounded-lg hover:text-orange-950 transition-all duration-300 ease-in-out hover:-translate-y-1 hover:shadow-lg">Real-Time Assessment</button>
+      <button className="hover:bg-orange-100 rounded-lg hover:text-orange-950 transition-all duration-300 ease-in-out hover:-translate-y-1 hover:shadow-lg">About Me</button>
     </div>
   )
 }
 
 export function ProfileLink () {
   return (
-    <div className="h-14 w-14 hover:rounded-lg hover:border border-b-blue-200">
+    <div className="h-14 w-14 hover:rounded-lg transition-all duration-300 ease-in-out hover:-translate-y-1 hover:shadow-lg">
       <a href="https://github.com/joshdagla" target="_blank" rel="noopener noreferrer">
         <img src={Git} alt="GitHub Profile" className="h-full w-full" />
       </a>
